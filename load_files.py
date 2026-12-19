@@ -66,7 +66,7 @@ response = client.indices.create(
     settings=settings,
     mappings=mapping
 )
-pprint(response.body)
+print(response.body)
 
 # Inspect the index mapping
 pprint(client.indices.get_mapping(index=index_name).body)
@@ -99,3 +99,5 @@ print("number of docs that failed: ", errors)
 client.indices.refresh(index=index_name)
 
 print(f"Done indexing documents into '{index_name}'!")
+
+
